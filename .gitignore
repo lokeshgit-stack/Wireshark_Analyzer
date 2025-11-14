@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+*.env
+
+# VSCode settings
+.vscode/
+
+# Mac system files
+.DS_Store
+
+# Logs
+*.log
+
+# PyCharm
+.idea/
+
+# Python virtual environment folder
+.env/
+.env/*
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# React build output
+build/
+dist/
+
+# Coverage reports
+.coverage
+htmlcov/
+
+# Docker
+*.dockerfile
+
+# Misc
+*.swp
+*.swo
+
+# Ignore environment variables file
+.env
+
+# Ignore any local config
+*.local

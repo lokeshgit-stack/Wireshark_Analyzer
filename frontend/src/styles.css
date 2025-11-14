@@ -1,0 +1,48 @@
+/* Basic styles */  
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  max-width: 800px;
+  margin: auto;
+  background: honeydew; 
+  /* background: linear-gradient( #13547a 0%, #80d0c7 100%), */
+}
+
+.container {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 8px #ccc;
+}
+
+h1, h2, h3 {
+  color: #333;
+}
+
+input[type="file"] {
+  margin-bottom: 10px;
+}
+
+button {
+  padding: 8px 16px;
+  font-size: 1em;
+  cursor: pointer;
+}
+
+.error {
+  color: red;
+  margin-top: 10px;
+}
+
+.alerts {
+  color: darkred;
+}
+
+.report {
+  white-space: pre-wrap;
+  background: #eee;
+  padding: 12px;
+  border-radius: 6px;
+  font-family: monospace;
+  margin-top: 10px;
+}
